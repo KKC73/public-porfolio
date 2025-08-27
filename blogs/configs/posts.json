@@ -1,0 +1,13 @@
+[
+    {
+      "id": "my_sample",
+      "date": "2025-07-25T00:18:00+07:00",
+      "version": "1.0.0",
+      "title": "My Sample",
+      "summary": "This is a summary of a made up blog post. Just some made up texts.",
+      "url": "https://raw.githubusercontent.com/KKC73/me/main/findings/sample1/README.md",
+      "assetUrlPrefix": "https://raw.githubusercontent.com/KKC73/me/main/findings/sample1",
+      "highlighted": true
+    }
+  ]
+  
